@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "271788228073",
+    "project_id": "hire-in-hour-ac65f",
+    "storage_bucket": "hire-in-hour-ac65f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271788228073:android:70d8033d2c89d2a8f5df78",
+        "android_client_info": {
+          "package_name": "com.example.hire_in_hour_final"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "271788228073-1im2aga5f89v52u79ctqnmkvm9nrq53f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEX_veIiwDKvMDRZZPblqHcX1QMw0Ncp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "271788228073-1im2aga5f89v52u79ctqnmkvm9nrq53f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "271788228073-pfm2gnj127vj79elmo8cgcg483amalef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hireInHourFinal"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>271788228073-pfm2gnj127vj79elmo8cgcg483amalef.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.271788228073-pfm2gnj127vj79elmo8cgcg483amalef</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBWOcD3J1DBpHG7QwyEWCo2QA1sgAVdJLE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>271788228073</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.hireInHourFinal</string>
+	<key>PROJECT_ID</key>
+	<string>hire-in-hour-ac65f</string>
+	<key>STORAGE_BUCKET</key>
+	<string>hire-in-hour-ac65f.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:271788228073:ios:2de38a6e567d9b7df5df78</string>
+</dict>
+</plist>
